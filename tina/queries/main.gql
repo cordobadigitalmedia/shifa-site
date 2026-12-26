@@ -4,6 +4,7 @@ query pageAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -18,6 +19,7 @@ query pageAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -32,6 +34,7 @@ query pageAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -46,6 +49,7 @@ query pageAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -62,6 +66,7 @@ query postAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -76,6 +81,7 @@ query postAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -90,6 +96,7 @@ query postAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -104,6 +111,7 @@ query postAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -144,6 +152,7 @@ query postAndNavConnection(
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -160,6 +169,7 @@ query postAndNavConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -174,6 +184,7 @@ query postAndNavConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -188,6 +199,7 @@ query postAndNavConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -204,6 +216,7 @@ query QuestionAnswerAndWrapper($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -218,6 +231,7 @@ query QuestionAnswerAndWrapper($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -232,6 +246,7 @@ query QuestionAnswerAndWrapper($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -246,6 +261,7 @@ query QuestionAnswerAndWrapper($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -286,6 +302,7 @@ query QuestionAnswerWrapperConnection(
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -302,6 +319,7 @@ query QuestionAnswerWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -316,6 +334,7 @@ query QuestionAnswerWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -330,6 +349,7 @@ query QuestionAnswerWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -370,6 +390,7 @@ query ResourceWrapperConnection(
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -386,6 +407,7 @@ query ResourceWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -400,6 +422,7 @@ query ResourceWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -414,6 +437,7 @@ query ResourceWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -454,6 +478,7 @@ query ResourceTypeWrapperConnection(
           _sys {
             filename
             basename
+            hasReferences
             breadcrumbs
             path
             relativePath
@@ -470,6 +495,7 @@ query ResourceTypeWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -484,6 +510,7 @@ query ResourceTypeWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -498,6 +525,7 @@ query ResourceTypeWrapperConnection(
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -514,6 +542,7 @@ query formAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -528,6 +557,7 @@ query formAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -542,6 +572,7 @@ query formAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
@@ -556,6 +587,7 @@ query formAndNav($relativePath: String!) {
       _sys {
         filename
         basename
+        hasReferences
         breadcrumbs
         path
         relativePath
